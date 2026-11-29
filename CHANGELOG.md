@@ -2,6 +2,13 @@
 
 All notable changes to this project. Versions follow major.minor.patch.
 
+## 1.2.0 (29 November 2026)
+
+### Added
+
+- Planned-post context menus now include **Swap**, which opens a local file picker and replaces the photo without uploading it.
+- Swapping keeps the post's caption, photo tags, schedule, visibility and grid position. For a carousel, it replaces the first cover image.
+
 ## 1.1.0 (30 October 2026)
 
 ### Added

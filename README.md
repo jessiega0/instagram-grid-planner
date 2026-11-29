@@ -2,7 +2,7 @@
 
 New here, or an AI agent setting this up? Start with SETUP.md.
 
-**Version 1.1.0 — released 30 October 2026.** Added optional in-app update checks and agent-assisted update instructions.
+**Version 1.2.0 — released 29 November 2026.** Added a local Swap action to planned-post menus while preserving post details.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 
