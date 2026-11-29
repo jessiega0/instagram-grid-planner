@@ -2,7 +2,7 @@
 
 New here, or an AI agent setting this up? Start with SETUP.md.
 
-**Version 1.2.1 — released 29 November 2026.** Restored original Instagram captions on published-post previews.
+**Version 1.2.2 — released 29 November 2026.** Replaced imported photo descriptions with verified Instagram captions when live sync is available.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 

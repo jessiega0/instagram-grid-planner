@@ -2,6 +2,14 @@
 
 All notable changes to this project. Versions follow major.minor.patch.
 
+## 1.2.2 (29 November 2026)
+
+### Fixed
+
+- Imported accessibility descriptions such as “Photo by …” are no longer presented as if they were the original Instagram caption.
+- Saved-snapshot posts are matched to live Instagram posts by permalink, so an open preview updates with the verified caption as soon as live sync completes.
+- If live sync is unavailable, the preview clearly asks for the account token and a refresh instead of showing the accessibility description.
+
 ## 1.2.1 (29 November 2026)
 
 ### Fixed
