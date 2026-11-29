@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "released": "2026-11-29",
   "notes": [
-    "Added a local Swap action to planned-post menus while preserving post details"
+    "Restored original Instagram captions on published-post previews"
   ],
   "files": [
     "planner.html",

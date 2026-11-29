@@ -2,6 +2,13 @@
 
 All notable changes to this project. Versions follow major.minor.patch.
 
+## 1.2.1 (29 November 2026)
+
+### Fixed
+
+- Published-post previews retain the original Instagram caption when a refresh response omits the caption property.
+- Opening an older live post with no saved caption requests that post's caption from Instagram and displays it when available.
+
 ## 1.2.0 (29 November 2026)
 
 ### Added
